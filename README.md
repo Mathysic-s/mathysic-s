@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Matheus Motta <img src="https://komarev.com/ghpvc/?username=mathysic-s&label=Profile%20views&color=0e75b6&style=flat" alt="mathysic-s" /></h1>
-<h3 align="center">Cybersecurity Enthusiast, Developer & Tech Explorer from Brazil 🇧🇷</h3>
+<h3 align="center">Cybersecurity Analyst, Developer from Brazil 🇧🇷</h3>
 
 <p align="center">
   <a href="https://twitter.com/mrmotta" target="blank"><img src="https://img.shields.io/twitter/follow/mrmotta?logo=twitter&style=for-the-badge" alt="mrmotta" /></a>
